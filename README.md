@@ -25,7 +25,8 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://kaggle.com/iamkapil" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="iamkapil" height="30" width="40" /></a>
+<a href="https://linkedin.com/in/kapil-gupta-2157b2263" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kapil-gupta-2157b2263" height="30" width="40" /></a>
+<a href="https://kaggle.com/kapilgupta5034" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="kapilgupta5034" height="30" width="40" /></a>
 <a href="https://www.hackerrank.com/kapilgupta50347" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="kapilgupta50347" height="30" width="40" /></a>
 </p>
 
